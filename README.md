@@ -1,4 +1,6 @@
 # React + Vite
+## When you open this in your device so login page is open login for employee dashboard Enter this login email "employee1@example.com" and password "123" so login page is open for employee dashboard you also use "employee2@example.com", "employee3@example.com", "employee4@example.com" and "employee5@example.com". And for admin dashboard write this "admin@example.com" and password "123"
+So that's it.Thanks for your time.Best of luck.
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
